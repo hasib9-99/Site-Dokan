@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-bangla: "Noto Sans Bengali", "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-brand: #0866FF;
+  --color-brand-dark: #0952C9;
+  --color-brand-light: #4D9AFF;
+  --color-brand-soft: #E7F3FF;
+  --color-ink: #0F1728;
+  --color-ink-muted: #475467;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F5F8FC;
+  --color-line: #E4EAF2;
+  --color-dark-bg: #0B1220;
+  --color-dark-surface: #111A2E;
+  --color-dark-surface-2: #16233B;
+  --color-dark-line: #22314F;
+  --color-dark-muted: #A8B7CF;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --fg: #0F1728;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: #0B1220;
+  --fg: #EEF3FB;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", "Noto Sans Bengali", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  display: block;
+}
+
+.font-bn {
+  font-family: "Noto Sans Bengali", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+::selection {
+  background: #0866FF;
+  color: white;
+}
+
+/* Soft editorial grid used only behind the hero. */
+.hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(8, 102, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(8, 102, 255, 0.055) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+.dark .hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(77, 154, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(77, 154, 255, 0.07) 1px, transparent 1px);
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-marquee { animation: none; }
+}

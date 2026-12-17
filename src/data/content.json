@@ -1,0 +1,892 @@
+{
+  "bn": {
+    "nav": {
+      "services": "সার্ভিস",
+      "why": "কেন আমরা",
+      "process": "কীভাবে কাজ করে",
+      "pricing": "প্যাকেজ",
+      "story": "আমার গল্প",
+      "faq": "প্রশ্নোত্তর",
+      "cta": "ফ্রি কথা বলুন",
+      "social": "সোশ্যাল শপ"
+    },
+    "hero": {
+      "badge": "সোশ্যাল সেলারদের জন্য ব্যক্তিগত ওয়েবসাইট",
+      "title": "আপনার সোশ্যাল শপের নিজস্ব জায়গা",
+      "highlight": "নিজস্ব জায়গা",
+      "sub": "ফেসবুকে বিক্রি করেন, কিন্তু সব কিছু ইনবক্সে থাকায় ক্লান্ত? SiteDokan আপনার ছোট ব্যবসার জন্য একটা সোজা, সুন্দর ও বিশ্বাসযোগ্য ওয়েবসাইট বানিয়ে দেয়—যেটা দেখে কাস্টমার বুঝতে পারে আপনি আসল।",
+      "cta1": "আপনার ওয়েবসাইট বানান",
+      "cta2": "কীভাবে কাজ করি",
+      "note": "৩-৭ দিনে ডেলিভারি • মোবাইল ফ্রেন্ডলি • সহজ ম্যানেজমেন্ট",
+      "avatars": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bangladeshi_woman.jpg/330px-Bangladeshi_woman.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Portrait_of_a_Bangladeshi_man_in_Dhaka.jpg/330px-Portrait_of_a_Bangladeshi_man_in_Dhaka.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/A_happy_artist_%28cropped%29.jpg/330px-A_happy_artist_%28cropped%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/A_man_from_Bangladesh.jpg/330px-A_man_from_Bangladesh.jpg"
+      ],
+      "stats": [
+        {
+          "value": "৩-৭ দিন",
+          "label": "দ্রুত ডেলিভারি"
+        },
+        {
+          "value": "১০০%",
+          "label": "মোবাইল অপ্টিমাইজড"
+        },
+        {
+          "value": "২৪/৭",
+          "label": "বন্ধুত্বপূর্ণ সাপোর্ট"
+        }
+      ],
+      "mock": {
+        "top": "আপনার অনলাইন স্টোর",
+        "orders": "আজকের অর্ডার",
+        "ordersV": "২৪+",
+        "growth": "কাস্টমার বিশ্বাস",
+        "growthV": "বেশি বিক্রি",
+        "live": "লাইভ",
+        "msg": "নতুন অর্ডার এসেছে!",
+        "title": "আপনার পণ্যের জন্য একটা আসল ঠিকানা",
+        "subtitle": "কাস্টমার এসে দেখে—হ্যাঁ, এটা একটা আসল ব্যবসা।"
+      }
+    },
+    "story": {
+      "tag": "প্রতিষ্ঠাতার কথা",
+      "title": "আমি নিজের ব্যবসার জন্য যা চেয়েছিলাম, সেটাই বানিয়েছি",
+      "paragraphs": [
+        "SiteDokan শুরু করেছিলাম একটা ছোট্ট লক্ষ্য নিয়ে—সোশ্যাল মিডিয়ায় বিক্রি করা ব্যবসাগুলোর নিজের একটা ঠিকানা থাকবে। সব কিছু ইনবক্সে চালিয়ে দেওয়া মানুষের জন্য সহজ ছিল না, আর কাস্টমারও কখনো কখনো বুঝতে পারতেন না কার সাথে কথা বলছেন।",
+        "আমি চাইনি এটা একটা জটিল টেকনিক্যাল প্রজেক্ট হয়ে যাক। তাই আমরা এমন ওয়েবসাইট বানাই যা দেখতে পরিচ্ছন্ন, মোবাইলে দ্রুত, আর দেখে মনে হয়—হ্যাঁ, এটা একটা আসল ব্যবসা।",
+        "প্রতিটি সাইটে আমি একটাই প্রশ্ন রাখি: কাস্টমার এসে ১০ সেকেন্ডে কি বুঝতে পারবে কী বেচা হয়, কীভাবে অর্ডার করে, আর কাকে বিশ্বাস করবে? না বুঝলে আমরা আবার সাজাই।"
+      ],
+      "signature": "ফাউন্ডার, SiteDokan",
+      "role": "ছোট ব্যবসার পাশে দাঁড়িয়ে",
+      "cta": "আপনার ব্যবসার কথা বলুন",
+      "caption": "বাংলাদেশের ছোট ব্যবসা — ২০২৬",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Shop_assistant_inside_a_colorful_women%27s_clothing_boutique%2C_Gaibandha%2C_Bangladesh_2026_02.jpg/960px-Shop_assistant_inside_a_colorful_women%27s_clothing_boutique%2C_Gaibandha%2C_Bangladesh_2026_02.jpg",
+      "insetImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Matri_Bhandar_2025_shopkeeper.jpg/500px-Matri_Bhandar_2025_shopkeeper.jpg"
+    },
+    "strip": {
+      "title": "যারা সোশ্যাল মিডিয়ায় বিক্রি করেন, তাদের জন্য তৈরি",
+      "items": [
+        "ফেসবুক সেলার",
+        "ইনস্টাগ্রাম শপ",
+        "ছোট ব্যবসা",
+        "হোম বেকারি",
+        "ফ্যাশন ব্র্যান্ড",
+        "লোকাল স্টোর"
+      ]
+    },
+    "services": {
+      "tag": "আমাদের সার্ভিস",
+      "title": "আপনার ব্যবসার জন্য দরকারি জিনিস, সব এক জায়গায়",
+      "sub": "শুধু পেজ নয়—একটা জায়গা যেখানে আপনার পণ্য, গল্প আর অর্ডার একসাথে থাকে।",
+      "items": [
+        {
+          "icon": "shop",
+          "title": "সোশ্যাল শপ ওয়েবসাইট",
+          "desc": "ফেসবুক বা ইনস্টাগ্রামে বিক্রি করেন? আপনার পণ্য, দাম আর অর্ডারের তথ্য একটা সুন্দর ওয়েবসাইটে সাজিয়ে দিই—যেটা দেখে কাস্টমার নিশ্চিত হয়।"
+        },
+        {
+          "icon": "store",
+          "title": "অনলাইন স্টোর",
+          "desc": "প্রোডাক্ট ক্যাটালগ, কার্ট আর অর্ডার সিস্টেমসহ একটা সোজা অনলাইন স্টোর, যেটা আপনি নিজেও চালাতে পারবেন।"
+        },
+        {
+          "icon": "landing",
+          "title": "ল্যান্ডিং পেজ",
+          "desc": "একটা পণ্য বা অফার নিয়ে এসে দেখাচ্ছেন? এক পেজেই গল্প, ছবি আর অর্ডার বাটন—কাস্টমার যেন সিদ্ধান্ত নিতে পারে।"
+        },
+        {
+          "icon": "mobile",
+          "title": "মোবাইল-ফার্স্ট ডিজাইন",
+          "desc": "আপনার কাস্টমারের বেশিরভাগই ফোন থেকে দেখেন। তাই প্রথম থেকেই মোবাইলে সুন্দর আর দ্রুত রাখি।"
+        },
+        {
+          "icon": "speed",
+          "title": "দ্রুত ও নিরাপদ",
+          "desc": "সাইট যেন ভারী না লাগে, সেটা নিয়ে আমরা কড়া। দ্রুত লোডিং, পরিচ্ছন্ন সেটআপ আর নিরাপদ ব্যবস্থা—সব কিছু।"
+        },
+        {
+          "icon": "support",
+          "title": "সাপোর্ট ও মেইনটেনেন্স",
+          "desc": "লঞ্চের পরও আমরা থাকি। ছবি বদল, দাম আপডেট বা কোনো সমস্যা—মেসেজ দিলেই সমাধান।"
+        }
+      ]
+    },
+    "why": {
+      "tag": "কেন SiteDokan",
+      "title": "কাস্টমার আপনার ব্যবসাকে চিনতে পারুক",
+      "sub": "একটা ভালো ওয়েবসাইট মানে শুধু ভালো লুক নয়—মানুষ আপনার ব্যবসা নিয়ে নিশ্চিত হয়।",
+      "points": [
+        {
+          "icon": "trust",
+          "title": "নিজের ঠিকানা, নিজের বিশ্বাস",
+          "desc": "ইনবক্সের বদলে নিজের ডোমেইনে পণ্য আর গল্প দেখলে কাস্টমারের বিশ্বাস বাড়ে।"
+        },
+        {
+          "icon": "design",
+          "title": "পরিচ্ছন্ন, ব্যক্তিগত ডিজাইন",
+          "desc": "আপনার পণ্যের ছবি, রঙ আর গল্প ধরে ডিজাইন করি—কোনো কপি-পেস্ট টেমপ্লেট নয়।"
+        },
+        {
+          "icon": "easy",
+          "title": "আপনি নিজেই চালাতে পারবেন",
+          "desc": "টেকনিক্যাল জানলেও হয়, না জানলেও হয়। প্রোডাক্ট আর তথ্য আপডেট সহজ করে দিই।"
+        },
+        {
+          "icon": "growth",
+          "title": "কম প্রশ্ন, বেশি অর্ডার",
+          "desc": "দাম, ডেলিভারি আর অর্ডারের ধাপ স্পষ্ট রাখি, ফলে কাস্টমারের প্রশ্ন কমে, অর্ডার বাড়ে।"
+        }
+      ],
+      "cardTitle": "ইনবক্স থেকে আপনার নিজের ওয়েবসাইটে",
+      "cardDesc": "অর্ডার এখন ইনবক্সে ছড়িয়ে থাকবে না। কাস্টমার পাবেন একটা পরিচ্ছন্ন জায়গা—পণ্য, দাম, গল্প আর অর্ডার সব একসাথে।",
+      "cardList": [
+        "কাস্টম ডোমেইন ও ব্র্যান্ডিং",
+        "হোয়াটসঅ্যাপ/মেসেঞ্জার অর্ডার বাটন",
+        "প্রোডাক্ট শোকেস ও গ্যালারি",
+        "দ্রুত লোডিং ও SEO রেডি"
+      ]
+    },
+    "process": {
+      "tag": "কীভাবে কাজ করে",
+      "title": "তিন ধাপে, কোনো ঝামেলা ছাড়াই",
+      "sub": "কথা বলা, বানানো আর লঞ্চ—সোজা তিনটি ধাপ, আমি সবখানে সাথে আছি।",
+      "steps": [
+        {
+          "num": "০১",
+          "title": "প্রথমে কথা বলি",
+          "desc": "আপনার ব্যবসা, পণ্য আর কাস্টমার নিয়ে একটু শুনি। কী দরকার, সেটা বুঝেই কাজ শুরু করি।"
+        },
+        {
+          "num": "০২",
+          "title": "তারপর বানাই",
+          "desc": "আপনার পণ্যের ছবি, রঙ আর গল্প ধরে একটি সুন্দর, মোবাইল-ফ্রেন্ডলি সাইট তৈরি করি।"
+        },
+        {
+          "num": "০৩",
+          "title": "লঞ্চ করি, সাথে থাকি",
+          "desc": "সাইট লাইভ করার পরও থাকি—যখনই কিছু বদলাতে হবে, বার্তা দিলেই তৈরি করে দিই।"
+        }
+      ]
+    },
+    "pricing": {
+      "tag": "প্যাকেজ",
+      "title": "মাসিক বা বার্ষিক — আপনার জন্য সুবিধাজনক যেটা",
+      "sub": "স্বচ্ছ দাম, কোনো লুকানো খরচ নেই। ছোট থেকে বড়—সব ব্যবসার জন্য সমাধান আছে।",
+      "popular": "সবচেয়ে জনপ্রিয়",
+      "currency": "৳",
+      "cta": "এই প্যাকেজ নিন",
+      "monthly": "মাসিক",
+      "yearly": "বার্ষিক",
+      "save": "২ মাস ফ্রি",
+      "only": "মাত্র",
+      "perMonth": "/মাস",
+      "perYear": "/বছর",
+      "billedMonthly": "মাসিক বিলিং • যেকোনো সময় বাতিল করা যায়",
+      "noteMonthly": "মাসিক পেমেন্ট • ডোমেইন/হোস্টিং চার্জ আলাদা হতে পারে",
+      "noteYearly": "বার্ষিক পেমেন্টে ২ মাস সাশ্রয় • ডোমেইন/হোস্টিং চার্জ আলাদা হতে পারে",
+      "plans": [
+        {
+          "name": "স্টার্টার",
+          "monthly": "১,২০০",
+          "yearlyTotal": "১২,০০০",
+          "yearlyMonthly": "১,০০০",
+          "desc": "নতুন সোশ্যাল সেলারদের জন্য সোজা শুরু।",
+          "features": [
+            "১ পেজ প্রফেশনাল ওয়েবসাইট",
+            "মোবাইল রেসপন্সিভ ডিজাইন",
+            "প্রোডাক্ট শোকেস সেকশন",
+            "হোয়াটসঅ্যাপ/মেসেঞ্জার বাটন",
+            "বেসিক SEO সেটআপ",
+            "বন্ধুত্বপূর্ণ সাপোর্ট"
+          ],
+          "featured": false
+        },
+        {
+          "name": "গ্রোথ",
+          "monthly": "২,৮০০",
+          "yearlyTotal": "২৮,৮০০",
+          "yearlyMonthly": "২,৪০০",
+          "desc": "যারা এখন বাড়ছেন, তাদের জন্য পূর্ণ সমাধান।",
+          "features": [
+            "মাল্টি-পেজ ওয়েবসাইট (৫ পেজ)",
+            "কাস্টম ডিজাইন ও ব্র্যান্ডিং",
+            "প্রোডাক্ট ক্যাটালগ/গ্যালারি",
+            "অর্ডার/ইনকুইরি ফর্ম",
+            "ফেসবুক পিক্সেল সেটআপ",
+            "অগ্রাধিকার সাপোর্ট"
+          ],
+          "featured": true
+        },
+        {
+          "name": "প্রিমিয়াম",
+          "monthly": "৫,৫০০",
+          "yearlyTotal": "৫৫,২০০",
+          "yearlyMonthly": "৪,৬০০",
+          "desc": "সিরিয়াস ব্র্যান্ডের জন্য সম্পূর্ণ ই-কমার্স।",
+          "features": [
+            "সম্পূর্ণ ই-কমার্স ওয়েবসাইট",
+            "কার্ট ও চেকআউট সিস্টেম",
+            "অ্যাডমিন প্যানেল",
+            "পেমেন্ট গেটওয়ে ইন্টিগ্রেশন",
+            "স্পিড ও সিকিউরিটি অপ্টিমাইজেশন",
+            "প্রিমিয়াম সাপোর্ট"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    "testimonials": {
+      "tag": "কাস্টমারের কথা",
+      "title": "সেলারদের নিজেদের কথা",
+      "sub": "বড় বড় দাবি নয়—যারা আমার সাথে কাজ করেছেন, তাদের সাধারণ অভিজ্ঞতা।",
+      "items": [
+        {
+          "name": "সাদিয়া আক্তার",
+          "role": "ফ্যাশন পেজ ওনার",
+          "text": "আগে শুধু ইনবক্সে অর্ডার নিতাম, অনেক কাস্টমার বিশ্বাস করত না। SiteDokan ওয়েবসাইট বানানোর পর আমার পেজটা অনেক বেশি প্রফেশনাল লাগছে এবং অর্ডারও বেড়েছে।",
+          "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bangladeshi_woman.jpg/330px-Bangladeshi_woman.jpg"
+        },
+        {
+          "name": "রাকিব হাসান",
+          "role": "গ্যাজেট সেলার",
+          "text": "খুব দ্রুত কাজটা হয়ে গেল। মোবাইল থেকে সাইটটা একদম স্মুথ চলে—এটা আমার জন্য সবচেয়ে বড় কথা। সাপোর্টও ভালো পেয়েছি।",
+          "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Portrait_of_a_Bangladeshi_man_in_Dhaka.jpg/330px-Portrait_of_a_Bangladeshi_man_in_Dhaka.jpg"
+        },
+        {
+          "name": "মেহজাবিন চৌধুরী",
+          "role": "হোম বেকারি বিজনেস",
+          "text": "আমি চেয়েছিলাম কাস্টমার কেক দেখে সহজে অর্ডার করতে পারে। তারা ঠিক যেমনটা বলেছিলাম, সেটাই বানিয়ে দিয়েছে—খুব সোজা, খুব সুন্দর।",
+          "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/A_happy_artist_%28cropped%29.jpg/330px-A_happy_artist_%28cropped%29.jpg"
+        },
+        {
+          "name": "জারিফুল ইসলাম",
+          "role": "অনলাইন বুটিক ওনার",
+          "text": "পণ্যের ছবি, দাম আর অর্ডারের সব তথ্য এখন এক জায়গায়। কাস্টমার সরাসরি সাইট দেখে আমাকে মেসেজ করে—আমার অনেক সময় বেঁচে যায়।",
+          "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/A_man_from_Bangladesh.jpg/330px-A_man_from_Bangladesh.jpg"
+        },
+        {
+          "name": "নুসরাত জাহান",
+          "role": "বিউটি প্রোডাক্ট সেলার",
+          "text": "নতুন কাস্টমাররা এখন প্রথম মেসেজেই প্রশ্ন কম করেন। ওয়েবসাইটে সব কিছু পরিষ্কার, তাই আমিও কম ব্যাখ্যা দিতে হয়।",
+          "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bengali_woman_portrait.jpg/330px-Bengali_woman_portrait.jpg"
+        },
+        {
+          "name": "তানজির আহমেদ",
+          "role": "ইলেকট্রনিক্স শপ",
+          "text": "টিমের সাথে কাজ করা সহজ ছিল। প্রোডাক্ট লিস্ট আর হোয়াটসঅ্যাপ বাটন ঠিকমতো সেট হয়েছে—লোডিংও দ্রুত, মোবাইলে ব্যবহার করা সহজ।",
+          "avatar": "https://upload.wikimedia.org/wikipedia/commons/6/67/Old_Bangladeshi_drinking_tea_cropped.jpg"
+        }
+      ]
+    },
+    "faq": {
+      "tag": "প্রশ্নোত্তর",
+      "title": "আপনার মনে যে প্রশ্নগুলো থাকতে পারে",
+      "items": [
+        {
+          "q": "ওয়েবসাইট বানাতে কত সময় লাগে?",
+          "a": "প্যাকেজ আর কাজের পরিধির উপর নির্ভর করে সাধারণত ৩ থেকে ৭ কার্যদিবসের মধ্যে ডেলিভারি দিই। আগে থেকেই সময়টা জানিয়ে দিই, যেন আপনি অপেক্ষা করে না থাকেন।"
+        },
+        {
+          "q": "আমি কি নিজে ওয়েবসাইটের তথ্য পরিবর্তন করতে পারব?",
+          "a": "হ্যাঁ। আপনি নিজেই প্রোডাক্ট, ছবি আর তথ্য আপডেট করতে পারবেন। প্রয়োজনে আমি একটা ছোট গাইড দিয়ে সাহায্য করব।"
+        },
+        {
+          "q": "ডোমেইন ও হোস্টিং কি আপনারা দেবেন?",
+          "a": "হ্যাঁ, সেটআপ করে দিতে পারি। খরচটা প্যাকেজের উপর নির্ভর করে আলাদা বা অন্তর্ভুক্ত হয়—আগেই স্পষ্ট করে বলি।"
+        },
+        {
+          "q": "ফেসবুক পেজের সাথে ওয়েবসাইট কানেক্ট করা যাবে?",
+          "a": "অবশ্যই। Messenger, WhatsApp, Facebook Pixel আর আপনার অন্য সোশ্যাল লিংক—সব যুক্ত করে দিই।"
+        },
+        {
+          "q": "পেমেন্ট কীভাবে করব?",
+          "a": "বিকাশ, নগদ বা ব্যাংক ট্রান্সফার—যেটা আপনার সুবিধাজনক। কাজ শুরু করতে সাধারণত ৫০% অগ্রিম নিই, বাকিটা ডেলিভারির সময়।"
+        }
+      ]
+    },
+    "cta": {
+      "title": "চলুন আপনার ব্যবসার জন্য একটা জায়গা বানাই",
+      "sub": "আপনি শুধু আপনার পণ্য আর পেজের কথা বলুন। বাকিটা নিয়ে আমি থাকব।",
+      "button": "এখনই কথা বলুন",
+      "button2": "প্যাকেজ দেখুন"
+    },
+    "contact": {
+      "tag": "যোগাযোগ করুন",
+      "title": "আপনার ব্যবসার কথা শুনতে চাই",
+      "sub": "নিচের ফর্মটা পূরণ করলে আপনার তথ্য ড্যাশবোর্ডে থাকবে এবং WhatsApp-এ একটি মেসেজ তৈরি হবে।",
+      "name": "আপনার নাম",
+      "namePh": "যেমন: সাদিয়া আক্তার",
+      "phone": "+880 1700-000000",
+      "phonePh": "+880 1XXX-XXXXXX",
+      "email": "hello@sitedokan.com",
+      "emailPh": "you@example.com",
+      "service": "আপনি কী চান?",
+      "servicePh": "সার্ভিস বাছুন",
+      "services": [
+        "সোশ্যাল শপ ওয়েবসাইট",
+        "ই-কমার্স স্টোর",
+        "ল্যান্ডিং পেজ",
+        "অন্য কিছু"
+      ],
+      "message": "আপনার প্রয়োজন সম্পর্কে বলুন",
+      "messagePh": "আপনার পণ্য, পেজ বা লক্ষ্য সম্পর্কে কিছু লিখুন...",
+      "submit": "WhatsApp-এ মেসেজ পাঠান",
+      "required": "দয়া করে নাম, ফোন নম্বর, সার্ভিস এবং মেসেজ পূরণ করুন।",
+      "successTitle": "মেসেজ প্রস্তুত!",
+      "success": "আপনার তথ্য ড্যাশবোর্ডে সংরক্ষিত হয়েছে এবং WhatsApp-এ একটি মেসেজ নতুন ট্যাব খোলা হয়েছে। সেখান থেকে Send চাপলেই হয়ে যাবে।",
+      "reset": "নতুন মেসেজ লিখুন",
+      "note": "মেসেজটি ড্যাশবোর্ডে জমা হয় এবং WhatsApp-এও খোলে—কোনো লগইন লাগবে না।",
+      "infoTitle": "সরাসরি কথা বলুন",
+      "infoSub": "সাধারণত ১ ঘণ্টার মধ্যে রিপ্লাই দিই।",
+      "response": "দ্রুত রিপ্লাই",
+      "trustLabel": "বিশ্বস্ত সেবা",
+      "supportLabel": "বন্ধুত্বপূর্ণ সাপোর্ট",
+      "whatsappUrl": "https://wa.me/8801700000000"
+    },
+    "footer": {
+      "desc": "সোশ্যাল মিডিয়া সেলারদের জন্য ওয়েবসাইট বানাই। ছোট ব্যবসার পাশে দাঁড়িয়ে কাজ করি—আপনার গল্পটা যেন ঠিকমতো শোনা যায়।",
+      "links": "কুইক লিংক",
+      "contact": "যোগাযোগ",
+      "rights": "সর্বস্বত্ব সংরক্ষিত।",
+      "made": "বাংলাদেশ থেকে ভালোবাসা দিয়ে তৈরি।",
+      "creditTitle": "ছবির ক্রেডিট",
+      "creditNote": "এখানকার মানুষ ও দোকানের ছবি উইকিমিডিয়া কমন্স থেকে নেওয়া প্রতীকী ছবি; দেখা মানুষজন SiteDokan-এর আসল কাস্টমার নয়।"
+    },
+    "social": {
+      "tag": "সোশ্যাল থেকে স্টোর",
+      "title": "ফেসবুকে দেখা, বাস্তবে বিশ্বাস",
+      "sub": "কাস্টমার আপনার পোস্ট দেখে আসেন, আপনার দোকান আর পণ্য দেখে নিশ্চিত হন। SiteDokan সেই বিশ্বাসের জন্য একটা নিজস্ব জায়গা বানিয়ে দেয়।",
+      "items": [
+        {
+          "platform": "facebook",
+          "title": "শেয়ার করা পোস্ট",
+          "desc": "সোশ্যাল ফিডে দেখা পণ্যের ছবি এখন আপনার নিজস্ব ওয়েবসাইটে সুন্দর করে সাজানো যায়।",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bangladeshi_women_are_taking_Selfie_at_the_wedding_ceremony_%2801%29.jpg/960px-Bangladeshi_women_are_taking_Selfie_at_the_wedding_ceremony_%2801%29.jpg"
+        },
+        {
+          "platform": "instagram",
+          "title": "বাস্তব দোকানের গল্প",
+          "desc": "দোকানের পরিবেশ আর মানুষের মুখ দেখে কাস্টমার বুঝতে পারেন—আপনি আসল।",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Shop_assistant_inside_a_colorful_women%27s_clothing_boutique%2C_Gaibandha%2C_Bangladesh_2026_02.jpg/960px-Shop_assistant_inside_a_colorful_women%27s_clothing_boutique%2C_Gaibandha%2C_Bangladesh_2026_02.jpg"
+        },
+        {
+          "platform": "whatsapp",
+          "title": "সরাসরি অর্ডারের পথ",
+          "desc": "সাইট দেখে মেসেজ বা হোয়াটসঅ্যাপে অর্ডার—কাস্টমারের জন্য সব কিছু সোজা।",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Dessert_shop%2C_Nila_Market%2C_Bangladesh_.jpg/960px-Dessert_shop%2C_Nila_Market%2C_Bangladesh_.jpg"
+        }
+      ]
+    },
+    "satisfaction": {
+      "tag": "ক্লায়েন্ট স্যাটিসফ্যাকশন",
+      "title": "যারা সন্তুষ্ট, তাদের কিছু মুহূর্ত",
+      "sub": "বাংলাদেশি ছোট ব্যবসা আর সেলারদের বাস্তব কাজের ছবি—যেখান থেকে বিশ্বাস শুরু হয়।",
+      "items": [
+        {
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/A_happy_artist_%28cropped%29.jpg/960px-A_happy_artist_%28cropped%29.jpg",
+          "label": "সন্তুষ্ট সেলার",
+          "name": "ক্রিয়েটিভ উদ্যোক্তা"
+        },
+        {
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Matri_Bhandar_2025_shopkeeper.jpg/960px-Matri_Bhandar_2025_shopkeeper.jpg",
+          "label": "বিশ্বাসী ব্যবসা",
+          "name": "দোকানের মালিক"
+        },
+        {
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Dessert_shop%2C_Nila_Market%2C_Bangladesh_.jpg/960px-Dessert_shop%2C_Nila_Market%2C_Bangladesh_.jpg",
+          "label": "প্রোডাক্ট প্রদর্শন",
+          "name": "ডেজার্ট শপ"
+        },
+        {
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Road_side_peanut_shop_from_Bangladesh.jpg/960px-Road_side_peanut_shop_from_Bangladesh.jpg",
+          "label": "লোকাল বিক্রি",
+          "name": "ছোট ব্যবসায়ী"
+        }
+      ]
+    }
+  },
+  "en": {
+    "nav": {
+      "services": "Services",
+      "why": "Why Us",
+      "process": "How It Works",
+      "pricing": "Pricing",
+      "story": "Our Story",
+      "faq": "FAQ",
+      "cta": "Let's Talk",
+      "social": "Social Shops"
+    },
+    "hero": {
+      "badge": "Personal websites for social sellers",
+      "title": "Give your social shop a place of its own",
+      "highlight": "place of its own",
+      "sub": "Selling on Facebook but tired of everything living in your inbox? SiteDokan builds a simple, beautiful website for your small business - one that helps customers see you're the real thing.",
+      "cta1": "Build Your Website",
+      "cta2": "See How It Works",
+      "note": "3-7 day delivery • Mobile friendly • Easy to manage",
+      "avatars": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bangladeshi_woman.jpg/330px-Bangladeshi_woman.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Portrait_of_a_Bangladeshi_man_in_Dhaka.jpg/330px-Portrait_of_a_Bangladeshi_man_in_Dhaka.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/A_happy_artist_%28cropped%29.jpg/330px-A_happy_artist_%28cropped%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/A_man_from_Bangladesh.jpg/330px-A_man_from_Bangladesh.jpg"
+      ],
+      "stats": [
+        {
+          "value": "3-7 Days",
+          "label": "Fast delivery"
+        },
+        {
+          "value": "100%",
+          "label": "Mobile optimized"
+        },
+        {
+          "value": "24/7",
+          "label": "Friendly support"
+        }
+      ],
+      "mock": {
+        "top": "Your Online Store",
+        "orders": "Today's Orders",
+        "ordersV": "24+",
+        "growth": "Customer Trust",
+        "growthV": "More Sales",
+        "live": "Live",
+        "msg": "New order received!",
+        "title": "A real home for your products",
+        "subtitle": "Customers land here and know: yes, this is a real business."
+      }
+    },
+    "story": {
+      "tag": "A note from the founder",
+      "title": "I built the kind of website I wished small sellers had",
+      "paragraphs": [
+        "I started SiteDokan after seeing the same thing again and again: talented people selling on Facebook and Instagram, but with nowhere that felt like their own. Every order lived in an inbox, and customers often had to ask, 'Are you a real business?'",
+        "I didn't want that to become another confusing tech project. So we build websites that feel simple, load fast on a phone, and look like the real thing - because that is exactly what you are.",
+        "On every site, I ask the same question: can someone understand what you sell, how to order, and why they can trust you in ten seconds? If the answer is no, we keep working until it is yes."
+      ],
+      "signature": "Founder, SiteDokan",
+      "role": "Standing beside small businesses",
+      "cta": "Tell me about your business",
+      "caption": "Small business in Bangladesh - 2026",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Shop_assistant_inside_a_colorful_women%27s_clothing_boutique%2C_Gaibandha%2C_Bangladesh_2026_02.jpg/960px-Shop_assistant_inside_a_colorful_women%27s_clothing_boutique%2C_Gaibandha%2C_Bangladesh_2026_02.jpg",
+      "insetImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Matri_Bhandar_2025_shopkeeper.jpg/500px-Matri_Bhandar_2025_shopkeeper.jpg"
+    },
+    "strip": {
+      "title": "Built for people who sell on social media",
+      "items": [
+        "Facebook Sellers",
+        "Instagram Shops",
+        "Small Businesses",
+        "Home Bakers",
+        "Fashion Brands",
+        "Local Stores"
+      ]
+    },
+    "services": {
+      "tag": "Our Services",
+      "title": "What your business needs, all in one place",
+      "sub": "Not just another page - a place where your products, story, and orders live together.",
+      "items": [
+        {
+          "icon": "shop",
+          "title": "Social Shop Website",
+          "desc": "Selling on Facebook or Instagram? We put your products, prices, and order details into one clean website customers can trust."
+        },
+        {
+          "icon": "store",
+          "title": "Online Store",
+          "desc": "A simple online store with a product catalog, cart, and order system - one you can easily run yourself."
+        },
+        {
+          "icon": "landing",
+          "title": "Landing Page",
+          "desc": "Promoting one product or offer? We put the story, photos, and order button on one page that helps people decide."
+        },
+        {
+          "icon": "mobile",
+          "title": "Mobile-First Design",
+          "desc": "Most of your customers are on their phones. We design for that first, so every visit feels quick and easy."
+        },
+        {
+          "icon": "speed",
+          "title": "Fast & Secure",
+          "desc": "We keep things light. Fast loading, a clean setup, and safe hosting so your site is always ready for business."
+        },
+        {
+          "icon": "support",
+          "title": "Support & Maintenance",
+          "desc": "We stay after launch. Change a photo, update a price, or fix something - just message us and it is handled."
+        }
+      ]
+    },
+    "why": {
+      "tag": "Why SiteDokan",
+      "title": "Make customers feel at home in your business",
+      "sub": "A good website isn't just about looks - it helps people feel sure they're in the right place.",
+      "points": [
+        {
+          "icon": "trust",
+          "title": "Your own place, real trust",
+          "desc": "Seeing your products and story on your own domain makes customers more comfortable ordering from you."
+        },
+        {
+          "icon": "design",
+          "title": "Clean, personal design",
+          "desc": "We design from your product photos, colors, and story - not a copied template."
+        },
+        {
+          "icon": "easy",
+          "title": "Easy for you to run",
+          "desc": "You do not need to be technical. We make updating products and information simple."
+        },
+        {
+          "icon": "growth",
+          "title": "Fewer questions, more orders",
+          "desc": "Clear prices, delivery details, and order steps mean fewer questions and more confident buyers."
+        }
+      ],
+      "cardTitle": "From an inbox to your own website",
+      "cardDesc": "Orders no longer have to live scattered across chats. Customers get one clean place for products, prices, your story, and ordering.",
+      "cardList": [
+        "Custom domain & branding",
+        "WhatsApp/Messenger order buttons",
+        "Product showcase & gallery",
+        "Fast loading & SEO ready"
+      ]
+    },
+    "process": {
+      "tag": "How It Works",
+      "title": "Three simple steps, no stress",
+      "sub": "A chat, a build, and a launch - three simple steps, and I'm with you the whole way.",
+      "steps": [
+        {
+          "num": "01",
+          "title": "We talk first",
+          "desc": "We start by listening about your business, products, and customers. Then we build around what you actually need."
+        },
+        {
+          "num": "02",
+          "title": "Then we build",
+          "desc": "Using your product photos, colors, and story, we create a beautiful site that works perfectly on a phone."
+        },
+        {
+          "num": "03",
+          "title": "Launch and stay close",
+          "desc": "We go live together, and I stay nearby. Need a change later? Send a message and it gets done."
+        }
+      ]
+    },
+    "pricing": {
+      "tag": "Pricing",
+      "title": "Monthly or yearly - pick what works for you",
+      "sub": "Clear prices, no hidden costs. There's an option for every stage of your business.",
+      "popular": "Most Popular",
+      "currency": "৳",
+      "cta": "Choose This Plan",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "save": "2 months free",
+      "only": "only",
+      "perMonth": "/mo",
+      "perYear": "/year",
+      "billedMonthly": "Billed monthly • Cancel anytime",
+      "noteMonthly": "Monthly payment • Domain/hosting may be separate",
+      "noteYearly": "Save 2 months with yearly billing • Domain/hosting may be separate",
+      "plans": [
+        {
+          "name": "Starter",
+          "monthly": "1,200",
+          "yearlyTotal": "12,000",
+          "yearlyMonthly": "1,000",
+          "desc": "A simple start for new social sellers.",
+          "features": [
+            "1-page professional website",
+            "Mobile responsive design",
+            "Product showcase section",
+            "WhatsApp/Messenger button",
+            "Basic SEO setup",
+            "Friendly support"
+          ],
+          "featured": false
+        },
+        {
+          "name": "Growth",
+          "monthly": "2,800",
+          "yearlyTotal": "28,800",
+          "yearlyMonthly": "2,400",
+          "desc": "A complete solution for businesses that are growing.",
+          "features": [
+            "Multi-page website (5 pages)",
+            "Custom design & branding",
+            "Product catalog/gallery",
+            "Order/inquiry form",
+            "Facebook Pixel setup",
+            "Priority support"
+          ],
+          "featured": true
+        },
+        {
+          "name": "Premium",
+          "monthly": "5,500",
+          "yearlyTotal": "55,200",
+          "yearlyMonthly": "4,600",
+          "desc": "Full e-commerce for serious brands.",
+          "features": [
+            "Complete e-commerce website",
+            "Cart & checkout system",
+            "Admin panel",
+            "Payment gateway integration",
+            "Speed & security optimization",
+            "Premium support"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    "testimonials": {
+      "tag": "Real stories",
+      "title": "In the sellers' own words",
+      "sub": "No big claims - just honest notes from people I've worked with.",
+      "items": [
+        {
+          "name": "Sadia Akter",
+          "role": "Fashion Page Owner",
+          "text": "I used to take orders only in my inbox and many customers hesitated. After SiteDokan built my website, the page feels much more professional and orders have gone up.",
+          "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bangladeshi_woman.jpg/330px-Bangladeshi_woman.jpg"
+        },
+        {
+          "name": "Rakib Hasan",
+          "role": "Gadget Seller",
+          "text": "The site came together quickly. It runs so smoothly on mobile, which matters most for my customers. Support has been great too.",
+          "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Portrait_of_a_Bangladeshi_man_in_Dhaka.jpg/330px-Portrait_of_a_Bangladeshi_man_in_Dhaka.jpg"
+        },
+        {
+          "name": "Mehzabin Chowdhury",
+          "role": "Home Bakery Business",
+          "text": "I wanted customers to see my cakes and order easily. They built exactly that - simple and beautiful, without making me explain everything twice.",
+          "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/A_happy_artist_%28cropped%29.jpg/330px-A_happy_artist_%28cropped%29.jpg"
+        },
+        {
+          "name": "Zariful Islam",
+          "role": "Online Boutique Owner",
+          "text": "Product photos, prices, and order details are all in one place now. Customers browse the site and message me directly, which saves me so much time.",
+          "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/A_man_from_Bangladesh.jpg/330px-A_man_from_Bangladesh.jpg"
+        },
+        {
+          "name": "Nusrat Jahan",
+          "role": "Beauty Product Seller",
+          "text": "New customers ask fewer questions because everything is clear on the site. I spend less time explaining and more time actually selling.",
+          "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bengali_woman_portrait.jpg/330px-Bengali_woman_portrait.jpg"
+        },
+        {
+          "name": "Tanjir Ahmed",
+          "role": "Electronics Shop",
+          "text": "Working with the team was easy. My product list and WhatsApp button were set up properly, and the site loads fast on mobile.",
+          "avatar": "https://upload.wikimedia.org/wikipedia/commons/6/67/Old_Bangladeshi_drinking_tea_cropped.jpg"
+        }
+      ]
+    },
+    "faq": {
+      "tag": "FAQ",
+      "title": "Questions you might have",
+      "items": [
+        {
+          "q": "How long does it take to build a website?",
+          "a": "Depending on the package and scope, we usually deliver within 3 to 7 business days. I'll tell you the timeline upfront so you're never left guessing."
+        },
+        {
+          "q": "Can I update the website content myself?",
+          "a": "Yes. You can update products, photos, and information yourself. I'll also share a short guide when we hand it over."
+        },
+        {
+          "q": "Do you provide domain and hosting?",
+          "a": "Yes, we can set that up for you. The cost is either separate or included depending on the package - we make that clear before starting."
+        },
+        {
+          "q": "Can you connect my Facebook page to the website?",
+          "a": "Absolutely. We can add Messenger, WhatsApp, Facebook Pixel, and your other social links."
+        },
+        {
+          "q": "How do I pay?",
+          "a": "bKash, Nagad, or bank transfer - whichever is convenient. We usually take 50% upfront to start and the rest at delivery."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Let's make a home for your business",
+      "sub": "Tell me about your products and your page. I'll take care of the rest.",
+      "button": "Let's Talk Now",
+      "button2": "View Packages"
+    },
+    "contact": {
+      "tag": "Get in touch",
+      "title": "I'd love to hear about your business",
+      "sub": "Fill in the form below - your details are saved here and a WhatsApp message opens, ready to send.",
+      "name": "Your name",
+      "namePh": "e.g. Sadia Akter",
+      "phone": "+880 1700-000000",
+      "phonePh": "+880 1XXX-XXXXXX",
+      "email": "hello@sitedokan.com",
+      "emailPh": "you@example.com",
+      "service": "What do you need?",
+      "servicePh": "Choose a service",
+      "services": [
+        "Social shop website",
+        "Online store",
+        "Landing page",
+        "Something else"
+      ],
+      "message": "Tell me about your project",
+      "messagePh": "Write a little about your products, page, or goals...",
+      "submit": "Send via WhatsApp",
+      "required": "Please fill in your name, phone number, service, and message.",
+      "successTitle": "Message ready!",
+      "success": "Your details are saved to the dashboard and a WhatsApp message has opened in a new tab. Just hit Send there.",
+      "reset": "Write another message",
+      "note": "Your message is saved to the dashboard and also opens WhatsApp - no login needed.",
+      "infoTitle": "Talk to me directly",
+      "infoSub": "I usually reply within 1 hour.",
+      "response": "Quick reply",
+      "trustLabel": "Trusted service",
+      "supportLabel": "Friendly support",
+      "whatsappUrl": "https://wa.me/8801700000000"
+    },
+    "footer": {
+      "desc": "We build websites for social media sellers. Small businesses are our whole focus - we make sure your story actually gets heard.",
+      "links": "Quick Links",
+      "contact": "Contact",
+      "rights": "All rights reserved.",
+      "made": "Made with care from Bangladesh.",
+      "creditTitle": "Photo credits",
+      "creditNote": "People and shop photos here are representative images from Wikimedia Commons; the people shown are not actual SiteDokan clients."
+    },
+    "social": {
+      "tag": "From social to store",
+      "title": "Seen on social. Trusted in real life.",
+      "sub": "Customers find you in the feed, then feel sure when they see your real shop and products. SiteDokan gives that trust a place of its own.",
+      "items": [
+        {
+          "platform": "facebook",
+          "title": "Posts that travel",
+          "desc": "Product photos from social feeds can now live in a clean website that feels like your business.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bangladeshi_women_are_taking_Selfie_at_the_wedding_ceremony_%2801%29.jpg/960px-Bangladeshi_women_are_taking_Selfie_at_the_wedding_ceremony_%2801%29.jpg"
+        },
+        {
+          "platform": "instagram",
+          "title": "The real shop story",
+          "desc": "Seeing the shop and the people behind it helps customers know you are the real thing.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Shop_assistant_inside_a_colorful_women%27s_clothing_boutique%2C_Gaibandha%2C_Bangladesh_2026_02.jpg/960px-Shop_assistant_inside_a_colorful_women%27s_clothing_boutique%2C_Gaibandha%2C_Bangladesh_2026_02.jpg"
+        },
+        {
+          "platform": "whatsapp",
+          "title": "A direct order path",
+          "desc": "Browse the site, then message or order on WhatsApp - simple for every customer.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Dessert_shop%2C_Nila_Market%2C_Bangladesh_.jpg/960px-Dessert_shop%2C_Nila_Market%2C_Bangladesh_.jpg"
+        }
+      ]
+    },
+    "satisfaction": {
+      "tag": "Client satisfaction",
+      "title": "Moments from happy sellers",
+      "sub": "Real Bangladeshi small-business moments that show the kind of trust your customers want to feel.",
+      "items": [
+        {
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/A_happy_artist_%28cropped%29.jpg/960px-A_happy_artist_%28cropped%29.jpg",
+          "label": "Happy seller",
+          "name": "Creative entrepreneur"
+        },
+        {
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Matri_Bhandar_2025_shopkeeper.jpg/960px-Matri_Bhandar_2025_shopkeeper.jpg",
+          "label": "Trusted business",
+          "name": "Shop owner"
+        },
+        {
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Dessert_shop%2C_Nila_Market%2C_Bangladesh_.jpg/960px-Dessert_shop%2C_Nila_Market%2C_Bangladesh_.jpg",
+          "label": "Product showcase",
+          "name": "Dessert shop"
+        },
+        {
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Road_side_peanut_shop_from_Bangladesh.jpg/960px-Road_side_peanut_shop_from_Bangladesh.jpg",
+          "label": "Local sales",
+          "name": "Small business owner"
+        }
+      ]
+    }
+  },
+  "credits": [
+    {
+      "title": "Bangladeshi woman",
+      "author": "Steve Evans",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bangladeshi_woman.jpg"
+    },
+    {
+      "title": "Portrait of a Bangladeshi man in Dhaka",
+      "author": "Steve Evans",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Bangladeshi_man_in_Dhaka.jpg"
+    },
+    {
+      "title": "A happy artist (cropped)",
+      "author": "Rup Chowdhury",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_happy_artist_%28cropped%29.jpg"
+    },
+    {
+      "title": "A man from Bangladesh",
+      "author": "Miiwii23",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_man_from_Bangladesh.jpg"
+    },
+    {
+      "title": "Bengali woman portrait",
+      "author": "Anton Gutmann",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bengali_woman_portrait.jpg"
+    },
+    {
+      "title": "Old Bangladeshi drinking tea cropped",
+      "author": "synthia k.",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Old_Bangladeshi_drinking_tea_cropped.jpg"
+    },
+    {
+      "title": "Dessert shop, Nila Market, Bangladesh",
+      "author": "Salim_Khandoker",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dessert_shop%2C_Nila_Market%2C_Bangladesh_.jpg"
+    },
+    {
+      "title": "Shop assistant inside a colorful women's clothing boutique, Gaibandha",
+      "author": "A S M Jobaer",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Shop_assistant_inside_a_colorful_women%27s_clothing_boutique%2C_Gaibandha%2C_Bangladesh_2026_02.jpg"
+    },
+    {
+      "title": "Matri Bhandar 2025 shopkeeper",
+      "author": "Aashaa",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Matri_Bhandar_2025_shopkeeper.jpg"
+    },
+    {
+      "title": "Bangladeshi women taking selfie at a wedding ceremony",
+      "author": "Moheen Reeyad",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bangladeshi_women_are_taking_Selfie_at_the_wedding_ceremony_%2801%29.jpg"
+    },
+    {
+      "title": "Bangladeshi grocery shop in Zinjira, Keraniganj",
+      "author": "Marufish",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bangladeshi_grocery_shop_in_Zinjira%2C_Keraniganj.jpg"
+    },
+    {
+      "title": "Road side peanut shop from Bangladesh",
+      "author": "Sm faysal",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Road_side_peanut_shop_from_Bangladesh.jpg"
+    }
+  ]
+}
