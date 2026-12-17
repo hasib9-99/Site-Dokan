@@ -78,8 +78,8 @@ function useTheme() {
 
 function useLang() {
   const [lang, setLang] = useState<Lang>(() => {
-    if (typeof window === 'undefined') return 'bn'
-    return (localStorage.getItem('ft-lang') as Lang) || 'bn'
+    if (typeof window === 'undefined') return 'en'
+    return (localStorage.getItem('ft-lang') as Lang) || 'en'
   })
   useEffect(() => { localStorage.setItem('ft-lang', lang) }, [lang])
   return { lang, setLang }
